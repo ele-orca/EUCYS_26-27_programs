@@ -1,4 +1,4 @@
-Simulation 12
+Simulation 10
 
 frequency = 18.00e9
 cellsize = 2.0e-9
