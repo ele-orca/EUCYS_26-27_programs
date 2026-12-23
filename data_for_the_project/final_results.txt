@@ -1,3 +1,51 @@
+Simulation 1:
+
+frequency = 9.00e9
+cellsize = 3.0e-9
+width = 4e-08
+eta = 1
+wavelength = 1.1542674605714306e-07
+thresholdOI = 0.009076418705
+
+does Sum work?: False	(the change in phase on I hasn't reached S in 2ns in some cases, because the FA is too big (same in sim2))
+does Carry-out work?: True
+
+Simulation 2:
+
+frequency = 10.00e9
+cellsize = 2.5e-9
+width = 4e-08
+eta = 1
+wavelength = 9.864761997104963e-08
+thresholdOI = 0.00702229517
+
+does Sum work?: False
+does Carry-out work?: True
+
+Simulation 3:
+
+frequency = 11.00e9
+cellsize = 2.0e-9
+width = 4e-08
+eta = 1
+wavelength = 8.771009887477796e-08
+thresholdOI = 0.0047052049050000004
+
+does Sum work?: True		(here we use t_start = 3.75e-9 for the reason given in sim1)
+does Carry-out work?: True
+
+Simulation 4:
+
+frequency = 11.50e9
+cellsize = 2.0e-9
+width = 4e-08
+eta = 1
+wavelength = 8.408313055602109e-08
+thresholdOI = 0.00367549282
+
+does Sum work?: True
+does Carry-out work?: True
+
 Simulation 18:
 
 frequency = 14.00e9
@@ -38,53 +86,7 @@ thresholdOI = 0.0054485204
 does Sum work?: True
 does Carry-out work?: True
 
-Simulation 21:
 
-frequency = 9.00e9
-cellsize = 3.0e-9
-width = 4e-08
-eta = 1
-wavelength = 1.1542674605714306e-07
-thresholdOI = 0.009076418705
-
-does Sum work?: False	(the change in phase on I hasn't reached S in 2ns in some cases, because the FA is too big (same in sim22))
-does Carry-out work?: True
-
-Simulation 22:
-
-frequency = 10.00e9
-cellsize = 2.5e-9
-width = 4e-08
-eta = 1
-wavelength = 9.864761997104963e-08
-thresholdOI = 0.00702229517
-
-does Sum work?: False
-does Carry-out work?: True
-
-Simulation 23:
-
-frequency = 11.00e9
-cellsize = 2.0e-9
-width = 4e-08
-eta = 1
-wavelength = 8.771009887477796e-08
-thresholdOI = 0.0047052049050000004
-
-does Sum work?: True		(here we use t_start = 3.75e-9 for the reason given in sim21)
-does Carry-out work?: True
-
-Simulation 24:
-
-frequency = 11.50e9
-cellsize = 2.0e-9
-width = 4e-08
-eta = 1
-wavelength = 8.408313055602109e-08
-thresholdOI = 0.00367549282
-
-does Sum work?: True
-does Carry-out work?: True
 
 Simulation 25:
 
